@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 64-bit" />
   </a>
   <a href="#sobre-o-stickersong">
-    <img src="https://img.shields.io/badge/By-NXCORE-18181b?style=for-the-badge" alt="Feito por NXCORE" />
+    <img src="https://img.shields.io/badge/By-NXCORE-18181b?style=for-the-badge" alt="Feito pelo NXCORE" />
   </a>
 </p>
 
@@ -27,7 +27,7 @@
 
 ## Sobre o StickerSong
 
-O **StickerSong** é um aplicativo desktop para Windows desenvolvido de forma independente por **NXCORE** para facilitar a criação, organização e envio de figurinhas personalizadas para o WhatsApp.
+O **StickerSong** é um aplicativo desktop para Windows desenvolvido de forma independente pelo **NXCORE** para facilitar a criação, organização e envio de figurinhas personalizadas para o WhatsApp.
 
 Diferente de ferramentas web limitadas, todo o processamento acontece localmente no seu computador — aproveitando o desempenho do seu próprio hardware para entregar figurinhas rápidas, leves e sem depender de sites externos.
 
@@ -75,10 +75,10 @@ Diferente de ferramentas web limitadas, todo o processamento acontece localmente
 
 ## 📦 Sobre este Repositório
 
-Este repositório serve exclusivamente para a **distribuição oficial dos instaladores e atualizações** do StickerSong. O código-fonte é fechado e mantido de forma privada por **NXCORE**.
+Este repositório serve exclusivamente para a **distribuição oficial dos instaladores e atualizações** do StickerSong. O código-fonte é fechado e mantido de forma privada pelo **NXCORE**.
 
 ---
 
 <div align="center">
-  <sub>Feito por <strong>NXCORE</strong> · © 2026 StickerSong</sub>
+  <sub>Feito pelo <strong>NXCORE</strong> · © 2026 StickerSong</sub>
 </div>
