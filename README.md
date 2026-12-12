@@ -1,14 +1,25 @@
 <div align="center">
 
-# 🎵 StickerSong
+<h1>🎵 StickerSong</h1>
+<p><strong>Crie figurinhas estáticas, animadas e com áudio para o WhatsApp direto do seu PC.</strong></p>
 
-**Crie figurinhas estáticas, animadas e com áudio para o WhatsApp direto do seu PC.**
+<p>
+  <a href="https://github.com/nxcore01/stickersong-releases/releases/latest">
+    <img src="https://img.shields.io/github/v/release/nxcore01/stickersong-releases?label=Download&color=10b981&style=for-the-badge" alt="Última Versão" />
+  </a>
+  <a href="https://github.com/nxcore01/stickersong-releases/releases/latest">
+    <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 64-bit" />
+  </a>
+  <a href="#sobre-o-stickersong">
+    <img src="https://img.shields.io/badge/By-NXCORE-18181b?style=for-the-badge" alt="Feito por NXCORE" />
+  </a>
+</p>
 
-[![Última Versão](https://img.shields.io/github/v/release/nxcore-apps/stickersong-releases?label=Download&color=10b981&style=for-the-badge)](https://github.com/nxcore-apps/stickersong-releases/releases/latest)
-[![Plataforma](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/nxcore-apps/stickersong-releases/releases/latest)
-[![Desenvolvido por](https://img.shields.io/badge/By-NXCORE-18181b?style=for-the-badge)](#)
-
-[⬇️ **Baixar Última Versão (.exe)**](https://github.com/nxcore-apps/stickersong-releases/releases/latest)
+<p>
+  <a href="https://github.com/nxcore01/stickersong-releases/releases/latest">
+    <strong>⬇️ Baixar Última Versão (.exe)</strong>
+  </a>
+</p>
 
 </div>
 
@@ -16,9 +27,9 @@
 
 ## Sobre o StickerSong
 
-O **StickerSong** é um aplicativo desktop para Windows desenvolvido pela **NXCORE** para facilitar a criação, organização e envio de figurinhas personalizadas para o WhatsApp.
+O **StickerSong** é um aplicativo desktop para Windows desenvolvido de forma independente por **NXCORE** para facilitar a criação, organização e envio de figurinhas personalizadas para o WhatsApp.
 
-Diferente de ferramentas web limitadas, o processamento acontece localmente no seu computador — aproveitando o desempenho do seu próprio hardware para entregar figurinhas rápidas, leves e sem depender de sites externos.
+Diferente de ferramentas web limitadas, todo o processamento acontece localmente no seu computador — aproveitando o desempenho do seu próprio hardware para entregar figurinhas rápidas, leves e sem depender de sites externos.
 
 ---
 
@@ -36,12 +47,12 @@ Diferente de ferramentas web limitadas, o processamento acontece localmente no s
 
 ## 📥 Como Baixar e Instalar
 
-1. Acesse a página da [**Última Release**](https://github.com/nxcore-apps/stickersong-releases/releases/latest).
+1. Acesse a página da [**Última Release**](https://github.com/nxcore01/stickersong-releases/releases/latest).
 2. Na seção **Assets**, clique no instalador `.exe` para iniciar o download.
 3. Execute o arquivo baixado e siga as instruções do assistente de instalação.
 
 > **Aviso do Windows Defender SmartScreen**  
-> Como o instalador é distribuído de forma independente sem certificado digital comercial, o Windows pode exibir a mensagem *"O Windows protegeu o computador"*. Para continuar a instalação normalmente, clique em **Mais informações** e depois em **Executar assim mesmo**.
+> Como o instalador é desenvolvido e distribuído de forma independente (sem certificado digital pago), o Windows pode exibir a mensagem *"O Windows protegeu o computador"*. Para continuar a instalação normalmente, clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 ---
 
@@ -64,10 +75,10 @@ Diferente de ferramentas web limitadas, o processamento acontece localmente no s
 
 ## 📦 Sobre este Repositório
 
-Este repositório é dedicado exclusivamente à **distribuição oficial dos instaladores e atualizações** do StickerSong. O código-fonte do aplicativo é proprietário e mantido em ambiente privado pela **NXCORE**.
+Este repositório serve exclusivamente para a **distribuição oficial dos instaladores e atualizações** do StickerSong. O código-fonte é fechado e mantido de forma privada por **NXCORE**.
 
 ---
 
 <div align="center">
-  <sub>Desenvolvido por <strong>NXCORE</strong> · © 2026 StickerSong</sub>
+  <sub>Feito por <strong>NXCORE</strong> · © 2026 StickerSong</sub>
 </div>
