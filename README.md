@@ -4,10 +4,10 @@
 <p><strong>Crie figurinhas estáticas, animadas e com áudio para o WhatsApp direto do seu PC.</strong></p>
 
 <p>
-  <a href="https://github.com/nxcore01/stickersong-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/nxcore01/stickersong-releases?label=Download&color=10b981&style=for-the-badge" alt="Última Versão" />
+  <a href="https://github.com/nxcore01/StickerSong/releases/latest">
+    <img src="https://img.shields.io/github/v/release/nxcore01/StickerSong?label=Download&color=10b981&style=for-the-badge" alt="Última Versão" />
   </a>
-  <a href="https://github.com/nxcore01/stickersong-releases/releases/latest">
+  <a href="https://github.com/nxcore01/StickerSong/releases/latest">
     <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 64-bit" />
   </a>
   <a href="#sobre-o-stickersong">
@@ -16,7 +16,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/nxcore01/stickersong-releases/releases/latest">
+  <a href="https://github.com/nxcore01/StickerSong/releases/latest">
     <strong>⬇️ Baixar Última Versão (.exe)</strong>
   </a>
 </p>
@@ -47,7 +47,7 @@ Diferente de ferramentas web limitadas, todo o processamento acontece localmente
 
 ## 📥 Como Baixar e Instalar
 
-1. Acesse a página da [**Última Release**](https://github.com/nxcore01/stickersong-releases/releases/latest).
+1. Acesse a página da [**Última Release**](https://github.com/nxcore01/StickerSong/releases/latest).
 2. Na seção **Assets**, clique no instalador `.exe` para iniciar o download.
 3. Execute o arquivo baixado e siga as instruções do assistente de instalação.
 
