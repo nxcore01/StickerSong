@@ -15,9 +15,6 @@
   </a>
 </p>
 
-<p>
-  <a href="https://github.com/nxcore01/StickerSong/releases/download/v1.0.1/StickerSong_1.0.1.exe">
-    <strong>⬇️ Baixar Última Versão (StickerSong_1.0.1.exe)</strong>
   </a>
 </p>
 
